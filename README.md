@@ -1,1 +1,2 @@
-# Task-07
+# Task 07 – Visualizing Sales Trends & Customer Behavior
+(Short professional README included earlier)

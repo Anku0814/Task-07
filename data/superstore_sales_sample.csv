@@ -1,0 +1,2 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Region,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+1,2024-01-01,2024-01-03,Standard,C1,John,Consumer,USA,NY,NY,East,Furniture,Chair,Chair X,200,2,0,50

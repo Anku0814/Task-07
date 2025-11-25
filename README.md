@@ -12,7 +12,7 @@ Correlation between numeric variables
 
 Basic customer behavior metrics
 
-The file insights_report.md contains professionally written explanations, interpretations, and answers to internship-style conceptual questions, such as:
+# The file insights_report.md contains professionally written explanations, interpretations, and answers to internship-style conceptual questions, such as:
 
 Difference between histogram and bar chart
 
